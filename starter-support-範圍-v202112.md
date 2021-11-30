@@ -14,9 +14,12 @@
 ---
 ### FEATURE 範圍
 #### payment
+- 綠界？
 #### invoice
 - 開立發票「不會」主動寄信 -> 若要寄信（？
 #### 物流
+- 黑貓？宅配通可否
+- 物流狀態 callback？
 #### login
 - line
 - google
