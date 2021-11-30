@@ -1,4 +1,3 @@
-
 ### EC UI 範圍
 #### 首頁
 - 全客製化
@@ -16,11 +15,20 @@
 ### FEATURE 範圍
 #### payment
 #### invoice
+- 開立發票「不會」主動寄信 -> 若要寄信（？
 #### 物流
-
-
 #### login
+- line
+- google
+- facebook
+#### article
+- 圖片、影片、行距、字型、顏色
+- [[https://user-images.githubusercontent.com/32530956/143981688-2a9ff3ff-ff42-47e9-a11c-8801436e3e08.png|width=320px]]
 
+#### others
+- pdf
+- excel
+- email
 ---
 ## DASHBOARD UI 範圍 (root route: /admin)
-#### 
+#### 表單
