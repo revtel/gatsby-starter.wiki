@@ -26,8 +26,8 @@
 #### order list (訂單列表）
 - 基礎模板 （ GenericResource )
   - 內容可以客製化，但外匡為 ant design table，不建議客製化，如需客製化，趨近於全客製。
-  - 支援 paging
-  - 支援 search
+  - 非客製化情況下，支援 paging
+  - 非客製化情況下，支援 search
 
 #### order detail (訂單詳細）
 - 基礎模板
