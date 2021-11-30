@@ -15,6 +15,7 @@
 - Product Variant 產品加價選項（包含不加價，也就是加價為 0 元）
   - 單選題 （ex. 是否要畫框，要加 100 元，不要加 0 元）
   - 多選題 （ex. 要哪一種顏色（黑色特貴），黑色要加 100 元，紅色加 0 元）
+  - 支援 extra_data
   - UI 層面不支援修改
   - [[https://i.imgur.com/jRkSXyX.png|width=320px]]
 
@@ -56,7 +57,7 @@
 
 #### cart (購物車）
 
-- 支援攜帶客製化資料 ( ex. pinbar 中的客製化拼圖原圖，及其尺寸大小 ）
+- 支援 extra_data 
 
 #### checkout (結帳流程）
 
