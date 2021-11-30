@@ -1,29 +1,27 @@
 ### EC UI 範圍
-#### 首頁
+#### landing (首頁)
 - 全客製化
 
-#### product detail
-- 全客製化
-- product variant
-
-#### product list
+#### product list （產品列表）
 - paging
 - search
 - category 是p寫死的
 
+#### product detail （產品詳細）
+- 全客製化
+- product variant
 
-#### cart
+#### profile （個人資料）
+- 是否支援 extra 欄位？還是都要過後端 / default 欄位有哪些
+
+#### cart （購物車）
 - cart item 其中的 `其他 ( else )` 欄位
   - 允許客製化 component 及其連帶的功能
 
-#### checkout 
+#### checkout (結帳流程）
 - 不支援客製
 - `enableInvoiceFeature` filed 可以 toggle 是否使用發票服務
   - 會決定 UI 上是否顯示 invoice section
-
-
-#### profile
-- 是否支援 extra 欄位？還是都要過後端 / default 欄位有哪些
 
 #### order list (訂單列表）
 - 基礎模板 （ GenericResource )
