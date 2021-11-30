@@ -36,11 +36,16 @@
 - 圖片、影片、行距、字型、顏色
 - [[https://user-images.githubusercontent.com/32530956/143981688-2a9ff3ff-ff42-47e9-a11c-8801436e3e08.png|width=320px]]
 
+### email
+- 寄信功能預設提供：order-create (確切是 payment success) / email register / email forget-pw 
+- 其餘寄信時機點另外客製化
+
 #### others
 - pdf
 - excel
 - csv
 - email
+  - email 模板全客製化
 
 
 ---
@@ -57,12 +62,22 @@
   - 編輯文章 `article` 取 instance.article 
   - 創建文章 `article` (可使用 form 中的 `rev-article-widget` 取代）
   - 上傳檔案 `file`
-
+- 可客製化區塊
+  - 表單最上方
+  - 表單最下方（submit button 之上）
 #### 表單 listing
 - 搜尋（多欄位一起搜尋）
 - paging
 - 動態調整每頁顯示數量 `pageSizeOptions`
 - 排序功能 `sortOptions`
 - 批次更新欄位 `canBulkWrite`
+- create instance button 不建議客製化，如需客製化，趨近於直接 enable 整頁客製。
 - 篩選功能 `filters` 例如訂單狀態
   - [[https://user-images.githubusercontent.com/32530956/144002587-c82e9fcb-8480-4d9c-9b46-08353788fd5e.png|width=300px]] 
+- table
+  - 詳情 button 可移除 `hasDetailButton`
+  - 刪除 button 可移除 `hasDeleteButton`
+  - 重新整理 button 不可移除
+- 可客製化區塊：
+  - table 與 paging 之間
+  - [[https://user-images.githubusercontent.com/32530956/144004334-7225ba61-8b20-4337-b48d-1ba940b4ec08.png|width=500px]]
