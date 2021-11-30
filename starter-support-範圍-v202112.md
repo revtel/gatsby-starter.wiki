@@ -4,13 +4,19 @@
 
 #### product detail
 - 全客製化
+- product variant
 
 #### product list
+- paging
+- search
+- category 是p寫死的
 
 #### checkout 
 
 #### cart
 
+### profile
+- 是否支援 extra 欄位？還是都要過後端
 ---
 ### FEATURE 範圍
 #### payment
@@ -35,3 +41,4 @@
 ---
 ## DASHBOARD UI 範圍 (root route: /admin)
 #### 表單
+#### 表單 listing
