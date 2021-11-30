@@ -16,7 +16,7 @@
 #### cart
 
 ### profile
-- 是否支援 extra 欄位？還是都要過後端
+- 是否支援 extra 欄位？還是都要過後端 / default 欄位有哪些
 ---
 ### FEATURE 範圍
 #### payment
