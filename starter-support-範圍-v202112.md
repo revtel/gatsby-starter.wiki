@@ -36,7 +36,7 @@
 
 ---
 
-### FEATURE 範圍
+### EC FEATURE 範圍
 
 #### cart (購物車）
 
