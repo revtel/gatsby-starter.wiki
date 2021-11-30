@@ -19,7 +19,7 @@
 #### checkout 
 - 不支援客製
 - `enableInvoiceFeature` filed 可以 toggle 是否使用發票服務
-  - 會決定 UI 上要不要 show invoice section
+  - 會決定 UI 上是否顯示 invoice section
 
 
 #### profile
