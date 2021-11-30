@@ -1,18 +1,33 @@
 ### EC UI 範圍
+
 #### landing (首頁)
 - 全客製化
 
 #### product list （產品列表）
-- paging
-- search
-- category 是p寫死的
+- 支援 paging
+- 支援 search
+- 支援 sorting
+- category 是 project 寫死的
+- ProductItem 有基礎樣式(包含產品縮圖、名稱、價格），可客製樣式。
 
 #### product detail （產品詳細）
 - 全客製化
-- product variant
+- Product Variant 產品加價選項（包含不加價，也就是加價為 0 元）
+  - 單選題 （ex. 是否要畫框，要加 100 元，不要加 0 元）
+  - 多選題 （ex. 要哪一種顏色（黑色特貴），黑色要加 100 元，紅色加 0 元）
+  - UI 層面不支援修改
+  - [[https://i.imgur.com/jRkSXyX.png|width=320px]]
+
 
 #### profile （個人資料）
-- 是否支援 extra 欄位？還是都要過後端 / default 欄位有哪些
+- UI 有基礎模板
+- 可以添加新欄位，目前 default 會有的 profile 資訊如下
+  - email（信箱）
+  - zip | city | district | address （地址資訊）
+  - gender（性別）
+  - phone（電話）
+  - name (姓名)
+
 
 #### cart （購物車）
 - cart item 其中的 `其他 ( else )` 欄位
