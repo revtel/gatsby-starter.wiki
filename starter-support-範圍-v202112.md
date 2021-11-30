@@ -25,6 +25,9 @@
   - UI 層面不支援修改
   - [[https://i.imgur.com/jRkSXyX.png|width=320px]]
 
+#### login modal
+- 預設 ui （不支援客製）
+  - [[https://user-images.githubusercontent.com/32530956/144020875-6008fd33-7d01-400d-9718-d5af597ece95.png|width=300px]]
 
 #### profile （個人資料）
 - UI 有基礎模板
