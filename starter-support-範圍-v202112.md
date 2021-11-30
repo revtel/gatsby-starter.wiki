@@ -14,6 +14,7 @@
 - 支援 sorting
 - category 是 project 寫死的
 - ProductItem 有基礎樣式(包含產品縮圖、名稱、價格），可客製樣式。
+- 左側 category 可隱藏，上下區塊可客製
 
 #### product detail （產品詳細）
 - 全客製化
