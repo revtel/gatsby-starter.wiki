@@ -32,6 +32,7 @@
 #### cart （購物車）
 - cart item 其中的 `其他 ( else )` 欄位
   - 允許客製化 component 及其連帶的功能
+- 不支援 merge product quantity
 
 #### checkout (結帳流程）
 - 不支援客製
