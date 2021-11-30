@@ -24,9 +24,22 @@
 
 #### profile
 - 是否支援 extra 欄位？還是都要過後端 / default 欄位有哪些
+
+#### order 系列
+- 全客製化、會有基礎模板
+
 ---
 
 ### FEATURE 範圍
+
+#### cart (購物車）
+
+- 支援攜帶客製化資料 ( ex. pinbar 中的客製化拼圖原圖，及其尺寸大小 ）
+
+#### checkout (結帳流程）
+
+- 支援 coupon (折價券)
+  - 支援低消使用門檻
 
 #### payment (金流）
 
@@ -73,6 +86,7 @@
 - line
 - google
 - facebook
+- email
 
 #### article
 - 圖片、影片、行距、字型、顏色
