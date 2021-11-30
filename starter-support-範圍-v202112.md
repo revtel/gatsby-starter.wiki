@@ -89,7 +89,7 @@
 - facebook
 - email
 
-#### article
+#### article （文章）
 - 圖片、影片、行距、字型、顏色
 - [[https://user-images.githubusercontent.com/32530956/143981688-2a9ff3ff-ff42-47e9-a11c-8801436e3e08.png|width=320px]]
 
