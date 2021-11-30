@@ -26,8 +26,10 @@
 - 是否支援 extra 欄位？還是都要過後端 / default 欄位有哪些
 
 #### order list (訂單列表）
-- 基礎模板
+- 基礎模板 （ GenericResource )
   - 內容可以客製化，但外匡為 ant design table，不建議客製化，如需客製化，趨近於全客製。
+  - 支援 paging
+  - 支援 search
 
 #### order detail (訂單詳細）
 - 基礎模板
