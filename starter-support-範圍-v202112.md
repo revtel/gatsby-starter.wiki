@@ -25,8 +25,14 @@
 #### profile
 - 是否支援 extra 欄位？還是都要過後端 / default 欄位有哪些
 
-#### order 系列
-- 全客製化、會有基礎模板
+#### order list (訂單列表）
+- 基礎模板
+  - 內容可以客製化，但外匡為 ant design table，不建議客製化，如需客製化，趨近於全客製。
+
+#### order detail (訂單詳細）
+- 基礎模板
+  - 內容可以客製化，但外匡為 ant design collapse，不建議客製化，如需客製化，趨近於全客製。
+
 
 ---
 
