@@ -4,6 +4,7 @@
 - admin
 - checkout
 - profile
+- 一般
 
 #### landing (首頁)
 - 全客製化
