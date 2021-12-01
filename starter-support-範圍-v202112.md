@@ -123,7 +123,7 @@
 - line (optional)
 - google (optional)
 - facebook (optional)
-- 一般註冊 (optional) (primaryUserType: `email` | `sms` (手機) | `username`)  / 忘記密碼
+- 一般註冊 (optional) (primaryUserType: `email` | `sms` (手機) | `username`)  / 忘記密碼
 
 
 #### article （文章）
