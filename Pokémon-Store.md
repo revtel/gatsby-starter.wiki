@@ -1,17 +1,21 @@
-### common config
+### Common config
 
 - client_id : `pokemon-store`
 
-### stg config
+### Stg config
+
+- host : https://pokemon-stg.netlify.app/
 
 - api docs : [API Docs](https://pokemon-store-api-stg.revtel2.com/docs)
 
-- stg console : 
+- console : 
   - `pokemon-store-admin`
   - `Revtel***`
 
-### prod config
+### Prod config
 
-- prod console : 
+- host : https://pokemon.netlify.app/
+
+- console : 
   - `preparing`
   - `preparing`
