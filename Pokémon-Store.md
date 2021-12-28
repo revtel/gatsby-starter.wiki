@@ -1,3 +1,5 @@
+Reference : [神奇寶貝圖鑑](https://pokemon.wingzero.tw/pokedex/generation/1/tw)
+
 ### Common config
 
 - client_id : `pokemon-store`
