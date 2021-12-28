@@ -25,9 +25,10 @@ Reference : [神奇寶貝圖鑑](https://pokemon.wingzero.tw/pokedex/generation/
 - api docs : [API Docs](https://pokemon-store-api.revtel2.com/docs)
 
 - console : 
-  - `preparing`
-  - `preparing`
+  - `pokemon-store-admin`
+  - `Revtel***`
+
 
 - dashboard :
-  - `preparing`
-  - `preparing`
+  - `pokemon`
+  - `Pokemon123`
