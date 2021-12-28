@@ -1,5 +1,7 @@
 Reference : [神奇寶貝圖鑑](https://pokemon.wingzero.tw/pokedex/generation/1/tw)
 
+Product Reference : https://www.ifchic.com/tw/designers/494-be-at-rbrick
+
 ### Common config
 
 - client_id : `pokemon-store`
