@@ -14,10 +14,18 @@ Reference : [神奇寶貝圖鑑](https://pokemon.wingzero.tw/pokedex/generation/
   - `pokemon-store-admin`
   - `Revtel***`
 
+- dashboard :
+  - `pokemon`
+  - `Pokemon123`
+
 ### Prod config
 
 - host : https://pokemon.netlify.app/
 
 - console : 
+  - `preparing`
+  - `preparing`
+
+- dashboard :
   - `preparing`
   - `preparing`
