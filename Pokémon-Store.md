@@ -22,6 +22,8 @@ Reference : [神奇寶貝圖鑑](https://pokemon.wingzero.tw/pokedex/generation/
 
 - host : https://pokemon.netlify.app/
 
+- api docs : [API Docs](https://pokemon-store-api.revtel2.com/docs)
+
 - console : 
   - `preparing`
   - `preparing`
