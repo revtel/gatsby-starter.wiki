@@ -1,6 +1,7 @@
-Reference : [神奇寶貝圖鑑](https://pokemon.wingzero.tw/pokedex/generation/1/tw)
-
-Product Reference : https://www.ifchic.com/tw/designers/494-be-at-rbrick , https://sites.google.com/a/stud.sju.edu.tw/design/ji-ben-jie-shao/chi-cun-jiang-jie
+Reference : 
+[神奇寶貝圖鑑](https://pokemon.wingzero.tw/pokedex/generation/1/tw)
+[參考公仔品牌](https://www.ifchic.com/tw/designers/494-be-at-rbrick)
+[參考公仔尺寸](https://sites.google.com/a/stud.sju.edu.tw/design/ji-ben-jie-shao/chi-cun-jiang-jie)
 
 ### Common config
 
