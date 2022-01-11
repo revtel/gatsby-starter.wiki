@@ -3,7 +3,7 @@
   - profile 頁面變更/填入 email (email 需經過驗證）
 - offline 付款 (W0102)
   - 付款方式新增「offline」
-  - 若為 offline，user 訂單可填入轉帳資訊，填入後不可更改（可 config 是否需要填寫轉帳資訊）
+  - 若為 offline，user 訂單可填入轉帳資訊
   - admin order detail 要看到轉帳資訊
 - singleton 
 - custom content
