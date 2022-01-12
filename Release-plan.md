@@ -11,13 +11,13 @@
 - > QC?
 - > cloudfront?
 
-### W0202 (BE: W0105)
+### W0202 (BE: W0105 -> 前端年後進)
 - 提供 extra_discount (jamie) / FE ignore
 - 加強 coupon discount (jamie)
   - admin coupon 新增 assign to user 功能
   - void coupon
   - profile 新增 get my coupons
 - 紅利回饋
-  - ??
+  - admin 可直接發紅利
 - sharing
   - admin ??
