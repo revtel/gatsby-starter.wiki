@@ -5,6 +5,7 @@
   - 付款方式新增「offline」
   - 若為 offline，user 訂單可填入轉帳資訊
   - admin order detail 要看到轉帳資訊
+  - private_profile (kyle) get_private_profile / also email
 - singleton 
 - custom content
 - > category content / product data
