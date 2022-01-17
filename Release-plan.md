@@ -24,5 +24,3 @@
   - profile 新增 get my coupons
 - 紅利回饋
   - admin 可直接發紅利
-- sharing
-  - admin ??
