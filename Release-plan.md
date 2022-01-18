@@ -1,11 +1,11 @@
 ### W0103 Wed.
 - 變更email + 驗證 (W0102)
   - profile 頁面變更/填入 email (email 需經過驗證）
+  - private_profile (kyle) get_private_profile / also email
 - offline 付款 (W0102)
   - 付款方式新增「offline」
   - 若為 offline，user 訂單可填入轉帳資訊
   - admin order detail 要看到轉帳資訊
-  - private_profile (kyle) get_private_profile / also email
 - singleton (landing / dynamic_product_category / dynamic_article_category
 - custom content
 - sharing (reurl)
