@@ -1,3 +1,11 @@
+### QC
+- qc -> on production branch
+- dev -> on stg branch
+- BD 避免 4N 週給客戶（剛上 prod）
+- 4N 當週 Wed -> Fri prod QC
+- regression? hotfix branch 4N 當週解掉（不卡 release 或 上 hotfix）
+- scenario -> [test plan](https://github.com/revtel/gatsby-starter/wiki/test-plan)
+
 ### W0103 Wed.
 - 變更email + 驗證 (W0102)
   - profile 頁面變更/填入 email (email 需經過驗證）
@@ -9,9 +17,7 @@
 - singleton (landing / dynamic_product_category / dynamic_article_category
 - custom content
 - sharing (reurl)
-- > category content / product data
-- > QC?
-- > cloudfront?
+
 
 ### W0201
 - 
