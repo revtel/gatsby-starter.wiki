@@ -11,11 +11,24 @@
 
 ### register
 - 一般註冊
- - 還沒寫～
+  - 還沒寫～
 - optional: 已註冊 email 
 - optional: 重寄 email
 
 ### checkout
+- 加入購物車
+  - 還沒寫～
+- 編輯購物車
+  - 還沒寫～
+- 刪除購物車商品
+- 編輯購物車資訊
+- 結帳（信用卡付款）
+- 結帳（offline pay）
+- offline pay 回填後五碼
+- 可看到訂單資訊
+
+### profile
+- 編輯 profile email
 
 ### product list
 - 顯示
