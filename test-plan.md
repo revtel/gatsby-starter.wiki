@@ -1,7 +1,8 @@
 ## ec
 ### login
 - 一般登入
-  - 還沒寫～
+  - 輸入錯誤帳號密碼，顯示錯誤訊息
+  - 輸入帳號密碼登入
 - google signin
   - 點擊 button 導至 provider 頁面，授權後導回 /social-signin 並自動登入
 - line signin
@@ -11,7 +12,7 @@
 
 ### register
 - 一般註冊
-  - 還沒寫～
+  - 填寫註冊 email，至信箱收認證信，點擊信箱連結，至網站輸入密碼，完成註冊
 - optional: 已註冊 email 
 - optional: 重寄 email
 
@@ -39,6 +40,10 @@
 - 顯示
   - 顯示商品名稱、價錢
   - carousel 切換圖片
+
+### reurl
+- 功能  
+  - admin product detail 儲存商品資料（og_image 欄位），複製分享連結，至 social provider 貼上，可看到商品預覽，點擊連結可正確跳轉至 product detail
 
 ## admin
 ### category
