@@ -41,10 +41,6 @@
   - 顯示商品名稱、價錢
   - carousel 切換圖片
 
-### reurl
-- 功能  
-  - admin product detail 儲存商品資料（og_image 欄位），複製分享連結，至 social provider 貼上，可看到商品預覽，點擊連結可正確跳轉至 product detail
-
 ## admin
 ### category
 - 編輯 category
@@ -53,11 +49,16 @@
 ### product 
 - 編輯商品
   - 商品名稱、價格改變，ec-site 同步更新
+
 ### order
 - 訂單確認
   - 可看到新 checkout 的訂單，確認訂單金額、購買人姓名無誤
 - 訂單查詢
   - 還沒補～
+
+### reurl
+- 功能  
+  - admin product detail 儲存商品資料（og_image 欄位），複製分享連結，至 social provider 貼上，可看到商品預覽，點擊連結可正確跳轉至 product detail
 
 ## 待討論
 ### searchText 搜尋功能，是否自動帶入 product name
