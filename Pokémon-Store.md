@@ -10,7 +10,7 @@ Reference :
 
 ### Stg config
 
-- host : https://pokemon-stg.netlify.app/
+- host : https://stage.pokemonstore.rocks/
 
 - api docs : [API Docs](https://pokemon-store-api-stg.revtel2.com/docs)
 
@@ -24,7 +24,7 @@ Reference :
 
 ### Prod config
 
-- host : https://pokemon.netlify.app/
+- host : https://www.pokemonstore.rocks/
 
 - api docs : [API Docs](https://pokemon-store-api.revtel2.com/docs)
 
