@@ -9,14 +9,20 @@
 ### W0103 Wed.
 - 變更email + 驗證 (W0102)
   - profile 頁面變更/填入 email (email 需經過驗證）
-  - private_profile (kyle) get_private_profile / also email
+  - dev: private_profile (kyle) get_private_profile / also email
 - offline 付款 (W0102)
   - 付款方式新增「offline」
   - 若為 offline，user 訂單可填入轉帳資訊
-  - admin order detail 要看到轉帳資訊
-- singleton (landing / dynamic_product_category / dynamic_article_category
-- custom content
+  - admin order detail 可看到 user 填入的轉帳資訊
+- singleton 網站設定
+  - 用於全站式單一 instance 的設定
+  - 目前支援三種：landing / dynamic_product_category / dynamic_article_category
 - sharing (reurl)
+  - 商品新增 share button（顯示於 admin product detail 與 ec product detail）
+  - 複製連結後，於其他 social media 分享連結，可看到商品 preview，點擊連結後，會看到 loading 畫面，接著跳到 ec product detail
+- custom content
+  - project sync with starter 架構調整
+
 
 
 ### W0201
