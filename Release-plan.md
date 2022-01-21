@@ -28,7 +28,7 @@
 ### W0201
 - 
 
-### W0202 (BE: W0105 -> 前端年後進)
+### 2207 (BE: W0105 -> 前端年後進/W0202)
 - 提供 extra_discount (jamie) / FE ignore
 - 加強 coupon discount (jamie)
   - admin coupon 新增 assign to user 功能
