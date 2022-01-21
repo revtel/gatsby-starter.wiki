@@ -24,15 +24,16 @@
   - project sync with starter 架構調整
 
 
-
-### W0201
-- 
-
 ### 2207 (BE: W0105 -> 前端年後進/W0202)
+- enhance jstorage/s3
+- GA
 - 提供 extra_discount (jamie) / FE ignore
 - 加強 coupon discount (jamie)
   - admin coupon 新增 assign to user 功能
   - void coupon
   - profile 新增 get my coupons
-- 紅利 points 回饋
-  - admin 可直接發紅利
+- 新增紅利 points discount
+  - admin 後台可直接發紅利
+  - 後端（project config）可設定 points 與現金折抵比例
+  - 實作 points 為 balance (無 history log)
+  - 目前儲值金與紅利都是用 points field
