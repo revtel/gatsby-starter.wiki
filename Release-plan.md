@@ -34,5 +34,5 @@
   - admin coupon 新增 assign to user 功能
   - void coupon
   - profile 新增 get my coupons
-- 紅利回饋
+- 紅利 points 回饋
   - admin 可直接發紅利
