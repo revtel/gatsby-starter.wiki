@@ -56,19 +56,18 @@
   - carousel 切換圖片
 
 ## admin
-
 ### 首頁
   - 能看見本月營收，本月訂單數，且數值正確。
 
 ### site singleton
-    ###landing
-      - 左側 menu (ex: 網站設定) 進入 singleton site instance list，點選「首頁設定」
-      - 新增修改首頁橫幅檔案，而 ec 首頁圖片或影片應該連同更換。
-    ### category
-      - 編輯 category
-      - 左側 menu (ex: 網站設定) 進入 singleton site instance list，點選「產品分類」
-      - 編輯類別名稱按下儲存，透過 ec-site product list 看商品列表應顯示更新後的類別名稱 
-    ### article
+  - landing
+    - 左側 menu (ex: 網站設定) 進入 singleton site instance list，點選「首頁設定」
+    - 新增修改首頁橫幅檔案，而 ec 首頁圖片或影片應該連同更換。
+  - category
+    - 編輯 category
+    - 左側 menu (ex: 網站設定) 進入 singleton site instance list，點選「產品分類」
+    - 編輯類別名稱按下儲存，透過 ec-site product list 看商品列表應顯示更新後的類別名稱 
+    - article
 
 ### product 
 - 編輯商品
@@ -82,6 +81,8 @@
   - 可看到新 checkout 的訂單，確認訂單金額、購買人姓名無誤
 - 訂單查詢
   - 無
+- offline 訂單改為已付款狀態
+  - 賣家確認 offline pay 後五碼後，可於後台變更付款狀態（只有 offline pay 才會有這個 button）
 
 ### reurl
 - 功能  
