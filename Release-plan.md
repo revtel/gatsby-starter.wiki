@@ -6,7 +6,7 @@
 - regression? hotfix branch 4N 當週解掉（不卡 release 或 上 hotfix）
 - scenario -> [test plan](https://github.com/revtel/gatsby-starter/wiki/test-plan)
 
-### W0103 Wed.
+### 2203 Wed.
 - 變更email + 驗證 (W0102)
   - profile 頁面變更/填入 email (email 需經過驗證）
   - dev: private_profile (kyle) get_private_profile / also email
