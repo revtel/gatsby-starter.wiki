@@ -33,8 +33,8 @@
   - admin coupon 新增 assign to user 功能
   - void coupon
   - profile 新增 get my coupons
-- 新增紅利 points discount
-  - admin 後台可直接發紅利
+- 新增 points discount
+  - admin 後台可直接發 points
   - 後端（project config）可設定 points 與現金折抵比例
   - 實作 points 為 balance (無 history log)
-  - 目前儲值金與紅利都是用 points field
+  - 目前儲值金與回饋都是用 points field
