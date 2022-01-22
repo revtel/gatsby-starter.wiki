@@ -17,7 +17,7 @@
 - singleton 網站設定
   - 用於全站式單一 instance 的設定
   - 目前支援三種：landing / dynamic_product_category / dynamic_article_category
-  - 目前 category 階層最多為兩層
+  - 目前 category 階層最多為三層
 - sharing (reurl)
   - 商品新增 share button（顯示於 admin product detail 與 ec product detail）
   - 複製連結後，於其他 social media 分享連結，可看到商品 preview，點擊連結後，會看到 loading 畫面，接著跳到 ec product detail
