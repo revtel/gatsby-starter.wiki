@@ -38,3 +38,4 @@
   - 後端（project config）可設定 points 與現金折抵比例
   - 實作 points 為 balance (無 history log)
   - 目前儲值金與回饋都是用 points field
+- product list pagination
