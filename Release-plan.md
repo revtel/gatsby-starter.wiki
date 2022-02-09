@@ -40,3 +40,6 @@
   - 實作 points 為 balance (無 history log)
   - 目前儲值金與回饋都是用 points field
 - product list pagination
+
+### 2211 
+- 訂單成立時機：前往 checkout 時就成立訂單（可稍後付款）(BE in discussion)
