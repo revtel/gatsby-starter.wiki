@@ -43,3 +43,4 @@
 
 ### 2211 
 - 訂單成立時機：前往 checkout 時就成立訂單（可稍後付款）(BE in discussion)
+- future: cart / checkout / order 畫面 reference design 
