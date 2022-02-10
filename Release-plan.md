@@ -26,7 +26,7 @@
 
 
 ### 2207 (BE: W0105 -> 前端年後進/W0202)
-- enhance jstorage/s3
+- enhance jstorage/s3 -> (?? product 置換ㄇ 沒有～～)
 - GA
   - predefined GA event (Chien + Guy)
 - 提供 extra_discount (jamie) / FE ignore
