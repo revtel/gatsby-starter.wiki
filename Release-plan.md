@@ -45,5 +45,8 @@
 - 後台成立自定義訂單 (migrate from pinbar)
 - [feat] post order info update in dashboard (uncertain: migrate from pinbar)
 - checkout resume：前往 checkout 時就成立訂單（可稍後付款）(BE develop first)
-- future: cart / checkout / order 畫面 reference design 
 - enhance jstorage/s3 -> site-config 全撈，每次 app initial 直接三個都撈回來
+- um toogle (config in site-config)
+- predefined order status filtering in admin site 乙珊 (W0203 給)
+- future: cart / checkout / order 畫面 reference design (往後面的 4N 移動)
+- reference design: product variant pin 乙珊 (W0203 給)
