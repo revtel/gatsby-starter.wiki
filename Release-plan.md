@@ -42,7 +42,7 @@
 - product list pagination
 
 ### 2211 
-- fb pixel
+- fb pixel + conversion api
 - 後台成立自定義訂單 (migrate from pinbar)
-- 訂單成立時機：前往 checkout 時就成立訂單（可稍後付款）(BE in discussion)
+- checkout resume：前往 checkout 時就成立訂單（可稍後付款）(BE develop first)
 - future: cart / checkout / order 畫面 reference design 
