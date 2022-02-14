@@ -42,7 +42,7 @@
 
 ### 2211 
 - fb pixel + conversion api
-- 後台成立自定義訂單 (migrate from pinbar)
+- 後台成立自定義訂單 (migrate from pinbar) / ATM 取號目前直接放棄
 - [feat] post order info update in dashboard (uncertain: migrate from pinbar)
 - checkout resume：前往 checkout 時就成立訂單（可稍後付款）(BE develop first)
 - enhance jstorage/s3 -> site-config 全撈，每次 app initial 直接三個都撈回來
