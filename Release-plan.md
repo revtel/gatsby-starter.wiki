@@ -31,13 +31,15 @@
 - 提供 extra_discount (jamie) / FE ignore
 - 加強 coupon discount (jamie)
   - admin coupon 新增 assign to user 功能
-  - void coupon
+  - void coupon (目前沒有)
   - profile 新增 get my coupons
 - 新增 points discount
   - admin 後台可直接發 points
   - 後端（project config）可設定 points 與現金折抵比例
   - 實作 points 為 balance (無 history log)
   - 目前儲值金與回饋都是用 points field
+  - checkout 結帳可選擇是否折抵 points
+  - checkout 目前未支援輸入欲折抵的 points 數值
 - product list pagination
 
 ### 2211 
