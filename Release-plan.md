@@ -40,7 +40,6 @@
   - 目前儲值金與回饋都是用 points field
   - checkout 結帳可選擇是否折抵 points
   - checkout 目前未支援輸入欲折抵的 points 數值
-- product list pagination
 - checkout resume*
 - staff create custom order*  
 
@@ -54,3 +53,4 @@
 - predefined order status filtering in admin site 乙珊 (W0203 給)
 - future: cart / checkout / order 畫面 reference design (往後面的 4N 移動)
 - reference design: product variant pin 乙珊 (W0203 給)
+- product list pagination
