@@ -41,6 +41,8 @@
   - checkout 結帳可選擇是否折抵 points
   - checkout 目前未支援輸入欲折抵的 points 數值
 - product list pagination
+- checkout resume*
+- staff create custom order*  
 
 ### 2211 
 - fb pixel + conversion api
