@@ -36,11 +36,15 @@
     - 如選擇三聯式發票，理應提供統一編號可以做填寫。
   - 備註資訊為選填
   - 運費和全站折扣應如期顯示在金額資訊區塊。
+  - 可使用 coupon、紅利
 - 結帳（信用卡付款）
   - 正確到頁面至綠界填寫信用卡資訊完成交易，並且倒回該訂單之訂單詳細頁面。
 - 結帳（offline pay）
   - 需要到訂單詳細頁面 將 offline pay order 回填後五碼
 - 可看到訂單資訊
+
+### checkout resume
+- 若 user 當下沒有完成付款，返回畫面，可以在 user profile 繼續結帳
 
 ### profile
 - 編輯 profile email
@@ -84,9 +88,27 @@
 - offline 訂單改為已付款狀態
   - 賣家確認 offline pay 後五碼後，可於後台變更付款狀態（只有 offline pay 才會有這個 button）
 
+### create custom order
+- staff 可於後台直接新增 custom order
+  - 物流方式「僅支援宅配」xx 目前版本不提供物流、金流、發票
+  - 不提供商品圖片
+
 ### reurl
 - 功能  
   - admin product detail 儲存商品資料（og_image 欄位），複製分享連結，至 social provider 貼上，可看到商品預覽，點擊連結可正確跳轉至 product detail
+
+### coupon
+- 功能
+  - 具有最低可使用門檻
+  - 設定起迄日
+  - 可 assign 給特定 user
+  - 可設定使用次數
+  - 設定是否 void
+
+### points
+- 功能
+  - 後台直接設定 user points 總數
+  - 前台結帳可 apply 點數（使用/不使用）
 
 ## 待討論
 ### searchText 搜尋功能，是否自動帶入 product name
