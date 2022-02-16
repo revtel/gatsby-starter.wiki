@@ -33,7 +33,7 @@
   - admin coupon 新增 assign to user 功能
   - void coupon
   - ec profile 新增 get my coupons
-  - coupon 過期或 void 則不會顯示、不可使用 (note: 迄日是當日 00:00，所以其實填的時候要加一天)  -> 這個要改
+  - coupon 過期或 void 則不會顯示、不可使用
   - 確認是否有扣除數量，不可再使用
 - 新增 points discount
   - admin 後台可直接發 points
@@ -45,6 +45,7 @@
 - checkout resume
 - staff create custom order
   - 僅支援宅配
+  - 僅支援線下付款
 
 ### 2211 
 - fb pixel + conversion api
