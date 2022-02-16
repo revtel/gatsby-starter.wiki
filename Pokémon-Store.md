@@ -32,6 +32,7 @@ Reference :
   - `pokemon-store-admin`
   - `Revtel***`
 
+- 測試付款記得退刷，目前寄生在 hecafe 上 [綠界帳號](https://github.com/revtel/hecafe-revamp/wiki#prod-%E7%B6%A0%E7%95%8C)
 
 - dashboard :
   - `pokemon`
