@@ -1,5 +1,5 @@
 ### QC
-- qc -> on production branch
+- qc -> on prod branch (our main branch is prod)
 - dev -> on stg branch
 - BD 避免 4N 週給客戶（剛上 prod）
 - 4N 當週 Wed -> Fri prod QC
