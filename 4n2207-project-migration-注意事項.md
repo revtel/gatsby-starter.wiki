@@ -6,6 +6,13 @@
 - gatsby-config remove: gatsby-plugin-google-analytics, gatsby-plugin-google-tagmanager
 - sdk version 0.1.77
 
+### private profile
+- 後端也要 enable private profile
+- extra_discount
+- coupon owner validation
+- checkout resume api
+- staff create custom order api
+
 others:
 - [adminResource](https://github.com/revtel/gatsby-starter/pull/83/commits/b16ab99c6a4d0dfa7b4100dcc01f168911288676)
 - [ProfileLayout/ProfileTabs padding fix](https://github.com/revtel/gatsby-starter/pull/83/commits/8813a8a5d73a3862502ae6a99493f596aed092c9)
