@@ -46,6 +46,7 @@
 - staff create custom order
   - 僅支援宅配
   - 僅支援線下付款
+  - 不支援開立發票
 
 ### 2211 
 - fb pixel + conversion api
