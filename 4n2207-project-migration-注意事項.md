@@ -6,8 +6,8 @@
 - gatsby-config remove: gatsby-plugin-google-analytics, gatsby-plugin-google-tagmanager
 - sdk version 0.1.77
 
-### private profile
-- 後端也要 enable private profile
+### api 後端
+- private profile: 後端也要 enable private profile (舊有資料要 migrate 兩段 provider：user -> profile -> private_profile)
 - extra_discount
 - coupon owner validation
 - checkout resume api
