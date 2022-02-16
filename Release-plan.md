@@ -27,21 +27,24 @@
 
 ### 2207 (BE: W0105 -> 前端年後進/W0202)
 - GA
-  - predefined GA event (Chien + Guy)
-- 提供 extra_discount (jamie) / FE ignore
-- 加強 coupon discount (jamie)
+  - predefined GA event
+- 提供 extra_discount (ignore)
+- 加強 coupon discount
   - admin coupon 新增 assign to user 功能
-  - void coupon (目前沒有)
-  - profile 新增 get my coupons
+  - void coupon
+  - ec profile 新增 get my coupons
+  - coupon 過期或 void 則不會顯示、不可使用 (note: 迄日是當日 00:00，所以其實填的時候要加一天)  -> 這個要改
+  - 確認是否有扣除數量，不可再使用
 - 新增 points discount
   - admin 後台可直接發 points
-  - 後端（project config）可設定 points 與現金折抵比例
+  - 後端（project config）可設定 points 與現金折抵比例 (ignore)
   - 實作 points 為 balance (無 history log)
   - 目前儲值金與回饋都是用 points field
   - checkout 結帳可選擇是否折抵 points
-  - checkout 目前未支援輸入欲折抵的 points 數值
-- checkout resume*
-- staff create custom order*  
+  - checkout 目前未支援輸入欲折抵的 points 數值 
+- checkout resume
+- staff create custom order
+  - 僅支援宅配
 
 ### 2211 
 - fb pixel + conversion api
