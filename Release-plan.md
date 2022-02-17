@@ -45,8 +45,9 @@
 - checkout resume
 - staff create custom order
   - 僅支援宅配
-  - 僅支援線下付款
+  - 僅支援線下付款，staff 確認訂單金額後，手動切換訂單狀態，前台訂單會切換至已完成
   - 不支援開立發票
+  - 不支援物流，需要的資訊 staff 填在附註欄位
 
 ### 2211 
 - fb pixel + conversion api
