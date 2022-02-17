@@ -50,6 +50,9 @@
   - 不支援物流，需要的資訊 staff 填在附註欄位
 
 ### 2211 
+- CODE:
+  - remove promo pages
+  - please use individual actions rather then use AppActions (import directly from module, not using by actions outlet)
 - fb pixel + conversion api
 - 後台成立自定義訂單 (migrate from pinbar) / ATM 取號目前直接放棄
 - [feat] post order info update in dashboard (uncertain: migrate from pinbar)
