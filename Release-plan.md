@@ -43,7 +43,7 @@
   - checkout 結帳可選擇是否折抵 points
   - checkout 目前未支援輸入欲折抵的 points 數值 
 - checkout resume
-  - 預設 expired 為七天 (project 可 config)
+  - 預設 expired 為七天 (project 可 config，紅利、coupon 不會還他)
   - 未 expired && 無 order_id
 - staff create custom order
   - 不支援宅配
