@@ -9,13 +9,13 @@
 - gatsby-config remove: gatsby-plugin-google-analytics, gatsby-plugin-google-tagmanager
 - sdk version 0.1.77
 
-### api 後端
+### api 後端(default 後端拉 BE starter 就會對）
 - private profile: 後端也要 enable private profile (舊有資料要 migrate 兩段 provider：user -> profile -> private_profile)
 - extra_discount
 - coupon owner validation
 - checkout resume api
 - staff create custom order api
-- 線下付款要跟後端講
+- *線下付款要跟後端講(offline) (BE 要設定 step function 回填物流 id)
 
 others:
 - [adminResource](https://github.com/revtel/gatsby-starter/pull/83/commits/b16ab99c6a4d0dfa7b4100dcc01f168911288676)
