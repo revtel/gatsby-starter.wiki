@@ -15,6 +15,7 @@
 - coupon owner validation
 - checkout resume api
 - staff create custom order api
+- 線下付款要跟後端講
 
 others:
 - [adminResource](https://github.com/revtel/gatsby-starter/pull/83/commits/b16ab99c6a4d0dfa7b4100dcc01f168911288676)
