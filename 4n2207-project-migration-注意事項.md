@@ -52,3 +52,5 @@ others:
 - [(feat) coupon assign to user](https://github.com/revtel/gatsby-starter/pull/83/commits/ddfe5bb708963fd8461a5549f273f52c76eff13f)
 - [(feat) admin resource for private profile comp](https://github.com/revtel/gatsby-starter/pull/83/commits/c8cb816be29502f2a1dbea373f051625da2f91dc)
 - [(feat) custom order](https://github.com/revtel/gatsby-starter/commit/33ce9a6639aa034894162cfe291ae7c3bca0b46e)
+- [(refactor) LoginModal onRegisterClick/onForgotPasswordClick](https://github.com/revtel/gatsby-starter/blob/ff00a6319a2490efbf42190d75eecbfce32d4ddc/src/AppContext/index.js#L112)
+- ps, 貨到付款不支援宅配
