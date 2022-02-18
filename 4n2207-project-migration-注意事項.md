@@ -1,3 +1,6 @@
+### sdk version
+- 0.1.84
+
 ### gtm/ga
 - 記得改 config 帳號（是否提供 default 公用帳號（不在乎 ga 的、沒要用 ga 的？））
 - 目前皆使用 revtel.ga 帳號開
