@@ -25,7 +25,7 @@
   - project sync with starter 架構調整
 
 
-### 2207 (BE: W0105 -> 前端年後進/W0202)
+### 2207
 - GA
   - predefined GA event
 - 提供 extra_discount (ignore)
