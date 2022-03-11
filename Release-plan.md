@@ -62,6 +62,9 @@
 - predefined order status filtering in admin site
 - reference design: product variant
 - product list pagination
-- future: cart / checkout / order 畫面 reference design (往後面的 4N 移動)
 - 強制 social user 驗證 email
 - some other issues fix
+
+### 2215
+- 運費計算、購買上限調整
+- cart / checkout / order 畫面 reference design
