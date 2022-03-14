@@ -17,9 +17,8 @@ https://github.com/revtel/gatsby-starter/pull/133/commits/3b3bc821b4e5413c2c0685
 https://github.com/revtel/gatsby-starter/pull/133/commits/c6b9a48d00d471a9ee9850bffd529d8e14d57e69
 
 ## 4n2207
-### sdk version
-- 0.1.84
-
+<details>
+  <summary>sdk version@0.1.84</summary>
 ### gtm/ga
 - 記得改 config 帳號（是否提供 default 公用帳號（不在乎 ga 的、沒要用 ga 的？））
 - 目前皆使用 revtel.ga 帳號開
@@ -73,3 +72,4 @@ others:
 - [(feat) custom order](https://github.com/revtel/gatsby-starter/commit/33ce9a6639aa034894162cfe291ae7c3bca0b46e)
 - [(refactor) LoginModal onRegisterClick/onForgotPasswordClick](https://github.com/revtel/gatsby-starter/blob/ff00a6319a2490efbf42190d75eecbfce32d4ddc/src/AppContext/index.js#L112)
 - ps, 貨到付款不支援宅配
+</details>
