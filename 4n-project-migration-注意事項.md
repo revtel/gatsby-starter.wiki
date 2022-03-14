@@ -1,3 +1,22 @@
+
+## 4n2211
+### sdk version
+- 0.11.0+
+Code migrate:
+1. siteCache 
+https://github.com/revtel/gatsby-starter/pull/133/commits/cbf254bbf5f3ab6ef7397d259b6419177b7baa68
+2. GA/FB
+https://github.com/revtel/gatsby-starter/pull/133/commits/9a055c08ec29742505e02806e1f7c2bcd3ac27fb
+3. AppActions/custom.js AppOutlet/custom.js
+https://github.com/revtel/gatsby-starter/pull/133/commits/94c87a873363ffef9bec6b87db0c4839ba26d8e2
+4. onCartLoaded
+https://github.com/revtel/gatsby-starter/pull/133/commits/1a56cca4f7debebe5b88a1a1d2eb9a53fbd75baf
+5. buildCat / useDimensionDetect
+https://github.com/revtel/gatsby-starter/pull/133/commits/3b3bc821b4e5413c2c0685db7bac0cacef20dbc6
+6. Proxy comp for loadingSpinner and LoginModal
+https://github.com/revtel/gatsby-starter/pull/133/commits/c6b9a48d00d471a9ee9850bffd529d8e14d57e69
+
+## 4n2207
 ### sdk version
 - 0.1.84
 
