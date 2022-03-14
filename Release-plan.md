@@ -51,11 +51,15 @@
   - 不支援開立發票
   - 不支援物流，需要的資訊 staff 填在附註欄位
 
-### 2211 
+### 2211
 - CODE:
   - 移除 promo 頁面：remove promo pages
   - 注意：直接 module import ServiceAction 不要用 actions outlet 去拿，actions outlet 目前已移除 ServiceAction
     - import please use individual actions rather then use AppActions (import directly from module, not using by actions outlet)
+    - [refactor] add AppActions/custom.js
+    - [refactor] add AppOutlet/custom.js
+    - [refactor] add onCartLoaded plugins
+- [refactor] Global spinner / LoginModal proxy component
 - [feat] 新增 FB pixel / conversion: fb pixel + conversion api
 - [feat] admin 新增訂單地址、物流方式更新: post order info update in dashboard
   - 超商地圖使用跳頁選取顯示的方式
@@ -78,13 +82,19 @@
     },
     ```
 - [enhance] 強制 social user 驗證 email -> 待確認，測試方式？直接從 private_profile 移除 email 可加入購物車，但 checkout edit cart config 會 error （因為 buyer_email invalid)
-- [enhance] cache for site-config jstorage/s3 -> 待確認，pokemon 為何沒有去打 cache，還是去 jstorage 撈？
+- [enhance] cache for site-config jstorage/s3
   - site-config 全撈
   - 每次 app initial 直接三個都撈回來
-- um toogle (config in site-config)  -> 待確認，程式碼沒有看到？
+- um toogle (config in site-config)  -> in progress
   - CODE 新增 `src/AppPages/um.js`
   - https://github.com/revtel/gatsby-starter/issues/94#issuecomment-1056500035
+- [feat] admin 新增未處理的線下訂單頁面（待驗訂單）: pending offline order page
+- [style] article detail ui revisit
+- [style] order list ui tuning
 - some other issues fix
+  - [fix] 結帳頁面新增附註：運費不可折扣、紅利不會退還
+  - [fix] order detail 顯示結帳時使用的折價券、點數
+  - [enhance] product list search 支援搜尋「商品名稱」(`name`)
 
 ### 2215
 - 運費計算、購買上限調整
