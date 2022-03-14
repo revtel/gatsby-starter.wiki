@@ -53,18 +53,40 @@
 
 ### 2211 
 - CODE:
-  - remove promo pages
-  - please use individual actions rather then use AppActions (import directly from module, not using by actions outlet)
-- fb pixel + conversion api
-- [feat] post order info update in dashboard (uncertain: migrate from pinbar)
-- enhance jstorage/s3 -> site-config 全撈，每次 app initial 直接三個都撈回來
-- um toogle (config in site-config)
-- predefined order status filtering in admin site
-- reference design: product variant
-- product list pagination
-- 強制 social user 驗證 email
+  - 移除 promo 頁面：remove promo pages
+  - 注意：直接 module import ServiceAction 不要用 actions outlet 去拿，actions outlet 目前已移除 ServiceAction
+    - import please use individual actions rather then use AppActions (import directly from module, not using by actions outlet)
+- [feat] 新增 FB pixel / conversion: fb pixel + conversion api
+- [feat] admin 新增訂單地址、物流方式更新: post order info update in dashboard
+  - 超商地圖使用跳頁選取顯示的方式
+- [feat] admin 新增訂單頁面預設區間 filter
+  - 預設區間為：當天、昨天、過去 7 天、過去 30 天、當月、上個月、自訂
+- [enhance] 商品數量 ui 調整、variant 單選提供兩種 ui -> 待確認：有這件事嗎
+  - reference design: product variant
+- [enhance] 商品列表支援 paging: product list pagination
+  - pageOptions 新增 pageSize config (default enable size: 24 ）[PR](https://github.com/revtel/rev.sdk.js/pull/58)
+  - ```js
+    {
+      path: `/articles`,
+      component: `src/Templates/ProductList/index.js`,
+      context: {
+        features: {
+          cat: false,
+          pageSize: 24,
+        },
+      },
+    },
+    ```
+- [enhance] 強制 social user 驗證 email -> 待確認，測試方式？直接從 private_profile 移除 email 可加入購物車，但 checkout edit cart config 會 error （因為 buyer_email invalid)
+- [enhance] cache for site-config jstorage/s3 -> 待確認，pokemon 為何沒有去打 cache，還是去 jstorage 撈？
+  - site-config 全撈
+  - 每次 app initial 直接三個都撈回來
+- um toogle (config in site-config)  -> 待確認，程式碼沒有看到？
+  - CODE 新增 `src/AppPages/um.js`
+  - https://github.com/revtel/gatsby-starter/issues/94#issuecomment-1056500035
 - some other issues fix
 
 ### 2215
 - 運費計算、購買上限調整
-- cart / checkout / order 畫面 reference design
+- 匯款
+- cart / checkout / order 畫面 reference design https://zpl.io/a77W5Kv 
