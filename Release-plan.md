@@ -61,7 +61,7 @@
     - [refactor] add onCartLoaded plugins
     - [refactor] sdk: useDetectDimension. sdk: buildCatDisplayMap
 - [refactor] Global spinner / LoginModal proxy component
-- [feat] 新增 FB pixel / conversion: fb pixel + conversion api
+- [feat] 新增 FB pixel / conversion: fb pixel + conversion api [FB 商務管理工具 -> 事件管理工具](https://business.facebook.com/commerce/)
 - [feat] admin 新增訂單地址、物流方式更新: post order info update in dashboard
   - 超商地圖使用跳頁選取顯示的方式
 - [feat] admin 新增訂單頁面預設區間 filter
@@ -114,6 +114,7 @@
   - [fix] 結帳頁面新增附註：運費不可折扣、紅利不會退還
   - [fix] order detail 顯示結帳時使用的折價券、點數
   - [enhance] product list search 支援搜尋「商品名稱」(`name`)
+
 ### 2215
 - 運費計算、購買上限調整
 - 匯款
