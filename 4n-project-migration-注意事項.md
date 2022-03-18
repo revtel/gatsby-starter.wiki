@@ -1,7 +1,7 @@
 
 ## 4n2211
 ### sdk version
-- 0.11.0+
+- 0.12.0+
 Code migrate:
 1. siteCache 
 https://github.com/revtel/gatsby-starter/pull/133/commits/cbf254bbf5f3ab6ef7397d259b6419177b7baa68
