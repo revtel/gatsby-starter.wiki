@@ -61,7 +61,7 @@
     - [refactor] add onCartLoaded plugins
     - [refactor] sdk: useDetectDimension. sdk: buildCatDisplayMap
 - [refactor] Global spinner / LoginModal proxy component
-- [feat] 新增 FB pixel / conversion: fb pixel + conversion api [FB 商務管理工具 -> 事件管理工具](https://business.facebook.com/commerce/)
+- [feat] 新增 FB pixel / conversion: fb pixel + conversion api [FB 商務管理工具 -> 事件管理工具](https://business.facebook.com/commerce/) [這裏(好難找)](https://business.facebook.com/events_manager2/list/pixel/354413086572477/overview?business_id=234147978262745&global_scope_id=234147978262745&nav_source=flyout_menu)
 - [feat] admin 新增訂單地址、物流方式更新: post order info update in dashboard
   - 超商地圖使用跳頁選取顯示的方式
 - [feat] admin 新增訂單頁面預設區間 filter
