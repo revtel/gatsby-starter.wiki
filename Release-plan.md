@@ -114,6 +114,8 @@
   - [fix] 結帳頁面新增附註：運費不可折扣、紅利不會退還
   - [fix] order detail 顯示結帳時使用的折價券、點數
   - [enhance] product list search 支援搜尋「商品名稱」(`name`)
+  - [fix] OrderPDF bug fix
+  - [enhance] (sdk 0.12.0) OrderPage `enableInvoiceFeature` (default: false)
 
 ### 2215
 - 運費計算、購買上限調整
