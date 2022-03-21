@@ -119,5 +119,5 @@
 
 ### 2215
 - 運費計算、購買上限調整
-- 匯款
+- 匯款欄位填寫 #122
 - cart / checkout / order 畫面 reference design https://zpl.io/a77W5Kv 
