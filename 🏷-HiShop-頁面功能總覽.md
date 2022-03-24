@@ -32,8 +32,7 @@
 [回目錄](#目錄)
 
 ## 後台
-* 登入頁 `/admin`
-* 首頁 `/admin`
+* 登入頁、首頁 `/admin`
 * 會員列表頁 `/admin/users`
 * 會員詳情頁 `/admin/users/?action=detail&id={id}`
 * 商品列表頁 `/admin/products`
