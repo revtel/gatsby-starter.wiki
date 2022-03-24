@@ -28,7 +28,7 @@
 * 結帳第 2 步驟：寄送資訊 `/checkout/info`
 * 結帳第 3 步驟：付款 `/checkout/review`
 
-> 分為 browse pages、login pages、checkout pages、articles pages、custom pages 5 大類
+> 分為 browse、login、checkout、articles、custom 5 大類 pages
 
 [回目錄](#目錄)
 
@@ -51,8 +51,8 @@
 * 重設密碼  (非頁面 modal)
 * 網站設定 `/admin/site`
 * 超商地圖 `/admin/select-cvs`
-* 登出 (非頁面)
+* 登出 (非頁面 button)
 
-> 分為 user pages、product pages、coupon pages、discount-list pages、order pages、article pages、site pages 7 大類
+> 分為 user、product、coupon、discount-list、order、article、site 7 大類 pages
 
 [回目錄](#目錄)
