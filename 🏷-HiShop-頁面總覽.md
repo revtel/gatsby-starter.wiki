@@ -28,6 +28,9 @@
 * 結帳第 2 步驟：寄送資訊 `/checkout/info`
 * 結帳第 3 步驟：付款 `/checkout/review`
 
+> 分為 5 大類：browser pages、login pages、checkout pages、articles pages、custom pages
+
+
 [回目錄](#目錄)
 
 ## 後台
