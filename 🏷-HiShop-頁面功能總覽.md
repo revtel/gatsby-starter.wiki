@@ -12,9 +12,9 @@
 ## 前台
 * 首頁 `/`
 * 商品列表頁 `/products`
-* 商品詳細頁 `/product?id={id}`
+* 商品詳細頁 `/product/?id={id}`
 * 文章列表頁 `/articles`
-* 文章詳細頁 `/article?id={id}`
+* 文章詳細頁 `/article/?id={id}`
 * 關於頁 `/about`
 * 註冊需求頁 `/register/request`
 * 註冊驗證頁 `/register/confirm`
@@ -29,4 +29,26 @@
 * 結帳第 2 步驟：寄送資訊 `/checkout/info`
 * 結帳第 3 步驟：付款 `/checkout/review`
 
+[回目錄](#目錄)
+
 ## 後台
+* 登入頁 `/admin`
+* 首頁 `/admin`
+* 會員列表頁 `/admin/users`
+* 會員詳情頁 `/admin/users/?action=detail&id={id}`
+* 商品列表頁 `/admin/products`
+* 商品詳情頁 `/admin/products/?action=detail&id={id}`
+* 優惠卷列表頁 `/admin/coupons`
+* 優惠卷詳情頁 `/admin/coupons/?action=detail&id={id}`
+* 滿額折扣列表頁 `/admin/discount-list`
+* 滿額折扣詳情頁 `/admin/discount-list/?action=detail&id={id}`
+* 訂單列表頁 `/admin/orders`
+* 訂單詳情頁 `/admin/orders/?action=detail&id={id}`
+* 待驗訂單 `/admin/orders/pending-offline-order`
+* 客製化訂單 (非頁面 modal)
+* 文章列表 `/admin/articles`
+* 文章詳情 `/admin/articles/?action=detail&id={id}`
+* 重設密碼  (非頁面 modal)
+* 網站設定 `/admin/site`
+* 超商地圖 `/admin/select-cvs`
+* 登出
