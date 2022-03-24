@@ -53,4 +53,6 @@
 * 超商地圖 `/admin/select-cvs`
 * 登出 (非頁面)
 
+> 分為 user pages、product pages、coupon pages、discount-list pages、order pages、article pages、site pages 7 大類
+
 [回目錄](#目錄)
