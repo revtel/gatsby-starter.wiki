@@ -9,8 +9,6 @@
 頁面總覽
 ===========
 ## 前台
-> 分為 browse pages、login pages、checkout pages、articles pages、custom pages 5 大類
-
 * 首頁 `/`
 * 商品列表頁 `/products`
 * 商品詳細頁 `/product/?id={id}`
@@ -29,6 +27,8 @@
 * 結帳第 1 步驟：購物車 `/checkout`
 * 結帳第 2 步驟：寄送資訊 `/checkout/info`
 * 結帳第 3 步驟：付款 `/checkout/review`
+
+> 分為 browse pages、login pages、checkout pages、articles pages、custom pages 5 大類
 
 [回目錄](#目錄)
 
