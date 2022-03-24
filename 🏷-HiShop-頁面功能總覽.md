@@ -50,4 +50,4 @@
 * 重設密碼  (非頁面 modal)
 * 網站設定 `/admin/site`
 * 超商地圖 `/admin/select-cvs`
-* 登出
+* 登出 (非頁面)
