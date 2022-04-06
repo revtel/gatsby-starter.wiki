@@ -126,3 +126,4 @@
 - 預設初次登入後台，會創建全部 site config (目前有四個：config, product_cat, article_cat, landing）
 - cart / checkout / order 畫面 reference design https://zpl.io/a77W5Kv 
 - merged checkout and order / note: fetch checkout rather then order
+- notify: 目前 primary user sns (手機註冊）未完整實作完～～若有需求需要額外實作
